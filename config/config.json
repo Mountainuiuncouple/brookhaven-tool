@@ -1,0 +1,16 @@
+{
+  "build": "2npw-cfb59c",
+  "stack": [
+    "python",
+    "rust",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 174,
+  "rev": "5h9r-9f1a"
+}
+# v8za3y
